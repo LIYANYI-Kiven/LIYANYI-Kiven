@@ -15,8 +15,3 @@ Genetics Ph.D. student at the University of Chinese Academy of Sciences / Instit
 ## 学术主页 | Academic website
 
 [个人主页 / Academic profile](https://liyanyi-kiven.github.io/Yanyi-Li.github.io/)
-
-## 语言 | Languages
-
-- [中文](README.md)
-- [English](README.md)
